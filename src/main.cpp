@@ -1,6 +1,4 @@
-#include <print>
-
-int main() {
-  std::println("one does not simply unwind DWARF CFI");
-  return 0;
+#include "attach.h"
+int main(int argc, char *argv[]) {
+    return attach(argc, argv);
 }
